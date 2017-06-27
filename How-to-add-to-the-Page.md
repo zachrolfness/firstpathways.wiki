@@ -13,7 +13,7 @@
 
 # How to add code
 **Always start by pulling the main code to your branch**
-1. git pull origin (your name)
+1. git pull origin master
 **Edit your code in the local folder**
 2. git status
 **It should display in red all the files you edited or added**
